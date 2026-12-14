@@ -2,7 +2,7 @@
 
 [日本語版 spec_jp.md](spec_jp.md)
 
-QuickImageView is a Windows image viewer and editor implemented with Qt 6 (Qt Quick / QML), C++17, Windows Imaging Component (WIC), and CMake. Image processing is separated from the UI in GUI-independent C++. This document covers version 4.2.0.
+QuickImageView is a Windows image viewer and editor implemented with Qt 6 (Qt Quick / QML), C++17, Windows Imaging Component (WIC), and CMake. Image processing is separated from the UI in GUI-independent C++. This document covers version 4.3.0.
 
 ## Viewing and operation
 
@@ -31,7 +31,7 @@ QuickImageView is a Windows image viewer and editor implemented with Qt 6 (Qt Qu
 
 ## Windows integration
 
-- File > Settings registers or removes the QuickImageView entry in the Explorer right-click menu (current user, HKCU). The entry is registered per file extension for every image the application opens (JPG, JPEG, PNG, TIF, TIFF, BMP, GIF, WebP, HEIC, HEIF, ICO, JXR, WDP, HDP, DDS), not once for all images, because on some PCs the shell does not apply an image-wide entry to HEIC, HEIF, and WebP files. The entry's icon is the one embedded in `QuickImageView.exe` (there is no separate icon file).
+- File > Settings registers or removes the QuickImageView entry in the Explorer right-click menu (current user, HKCU). The entry is registered per file extension for every image the application opens (JPG, JPEG, PNG, TIF, TIFF, BMP, GIF, WebP, HEIC, HEIF, AVIF, ICO, JXR, WDP, HDP, DDS), not once for all images, because on some PCs the shell does not apply an image-wide entry to HEIC, HEIF, WebP, and AVIF files. The entry's icon is the one embedded in `QuickImageView.exe` (there is no separate icon file).
 - At startup, an entry that runs this executable is repaired: missing per-extension entries are added, a stale icon is rewritten, and the old image-wide entry of earlier versions is removed. Entries of another executable are left alone, and nothing is created when the entry was never registered.
 - File > Settings also sets the window size: the width and height of the content area in pixels (480 x 320 up to 7680 x 4320; the default is 720 x 480). The size is saved in `%LOCALAPPDATA%\maktak-105\QuickImageView\settings.ini`, used at the next start (limited to the primary screen), and applied to the current window unless it is maximized.
 - `scripts/install.ps1` installs per user under `%LOCALAPPDATA%` and registers the entry unless `-NoRegisterContextMenu` is given.
@@ -46,8 +46,8 @@ QuickImageView is a Windows image viewer and editor implemented with Qt 6 (Qt Qu
 
 ## Supported image formats
 
-- Open: BMP, GIF, ICO, JPEG, JPEG XR, PNG, TIFF, Windows Media Photo, and DDS through WIC; WebP through Qt's WebP image-format plugin; HEIC and HEIF through an installed WIC codec.
-- The Open dialog lists JPG/JPEG, PNG, TIFF, BMP, GIF, WebP, HEIC, and HEIF.
+- Open: BMP, GIF, ICO, JPEG, JPEG XR, PNG, TIFF, Windows Media Photo, and DDS through WIC; WebP through Qt's WebP image-format plugin; HEIC, HEIF, and AVIF through an installed WIC codec.
+- The Open dialog lists JPG/JPEG, PNG, TIFF, BMP, GIF, WebP, HEIC, HEIF, and AVIF.
 
 ## Out of scope
 

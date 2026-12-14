@@ -1,4 +1,4 @@
-QuickImageView - 配布パッケージ v4.2.0
+QuickImageView - 配布パッケージ v4.3.0
 
 この文書は配布物の内容と、このバージョンで文書化されている動作を説明するものです。
 
@@ -43,7 +43,7 @@ EXIFと保存:
 対応形式とコーデック:
 - 開く: BMP、GIF、ICO、JPEG、JPEG XR、PNG、TIFF、Windows Media Photo、DDSは
   Windows Imaging Component（WIC）を使用します。WebPはQtのWebP画像フォーマット
-  プラグインを使用します。HEICとHEIFは、PCに対応するWICコーデックが必要です。
+  プラグインを使用します。HEIC、HEIF、AVIFは、PCに対応するWICコーデックが必要です。
 - 保存: PNG、JPEG、BMP、TIFF、WebP、HEIC/HEIFに保存できます。TIFFはWICで書きます。
   HEIC/HEIFの保存にはWindowsのHEIFエンコーダー（HEIF画像拡張機能とHEVCビデオ拡張機能）が
   必要で、無い場合は保存に失敗します。
@@ -57,7 +57,7 @@ EXIFと保存:
 - 右上のボタンは水色の地球儀とEnglishまたは日本語を表示します。押して切り替えます。
 - メニューは「ファイル、編集、ヘルプ」の順です。「ヘルプ > ヘルプ」で同梱ヘルプを開き、
   「ヘルプ > バージョン情報」で版数と作者情報を確認できます。
-- 「ファイル > 設定」で、開ける全ての画像（HEIC・HEIF・WebPを含む）のExplorer右クリック
+- 「ファイル > 設定」で、開ける全ての画像（HEIC・HEIF・WebP・AVIFを含む）のExplorer右クリック
   メニューへQuickImageViewを追加・削除できます（現在のユーザー、HKCU）。同じ画面でウィンドウサイズ（ピクセル、既定は720×480）も
   指定でき、次回の起動時に使い、いまのウィンドウにも反映します。
 

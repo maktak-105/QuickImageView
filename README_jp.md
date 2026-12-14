@@ -2,7 +2,7 @@
 
 Qt 6（Qt Quick / QML）とC++17で作ったWindows向けの軽量画像ビューアー・画像編集アプリです。画像の表示、編集、別形式保存ができ、日本語と英語を切り替えられます。
 
-バージョン: **v4.2.0**
+バージョン: **v4.3.0**
 
 ## 配布版を使う
 
@@ -30,13 +30,13 @@ Get-FileHash .\QuickImageView-binary.zip -Algorithm SHA256
 - ファイル名、寸法、形式、ファイルサイズ、EXIFのメーカー・機種・撮影日時をフローティングウィンドウに表示し、コピーできる
 - 品質・圧縮オプションを指定して別形式で保存する。ファイル選択は画像のあるフォルダーで開き、原本と既存ファイルは上書きせず（警告ダイアログで知らせる）、拡張子が無ければ選択した形式の拡張子を補い、保存したファイルを現在の画像として読み込み直す
 - `--convert`でコマンドラインから画像を変換する
-- ファイル > 設定から、開ける全ての画像（HEIC・HEIF・WebPを含む）のExplorer右クリックメニューへの登録と、ウィンドウサイズ（既定は720×480）の指定ができる
+- ファイル > 設定から、開ける全ての画像（HEIC・HEIF・WebP・AVIFを含む）のExplorer右クリックメニューへの登録と、ウィンドウサイズ（既定は720×480）の指定ができる
 - 右上のボタンで日本語とEnglishを切り替える
 - ダークテーマ（タイトルバーを含む）、アプリ内ヘルプ、バージョン情報
 
 ## 対応形式
 
-- 開く: BMP、GIF、ICO、JPEG、JPEG XR、PNG、TIFF、Windows Media Photo、DDSはWindows Imaging Component（WIC）で読み込みます。WebPはQtのWebP画像フォーマットプラグインで読み込みます。HEICとHEIFは、対応するWICコーデックが導入されている場合に読み込めます。
+- 開く: BMP、GIF、ICO、JPEG、JPEG XR、PNG、TIFF、Windows Media Photo、DDSはWindows Imaging Component（WIC）で読み込みます。WebPはQtのWebP画像フォーマットプラグインで読み込みます。HEIC、HEIF、AVIFは、対応するWICコーデックが導入されている場合に読み込めます。
 - 保存: PNG、JPEG、BMP、TIFF、WebP、HEIC/HEIFに保存できます。TIFFはWICで書くため、Qtのプラグインは不要です。HEIC/HEIFの保存にはWindowsのHEIFエンコーダー（HEIF画像拡張機能とHEVCビデオ拡張機能）が必要で、無い環境では保存に失敗します。
 - 保存先を選ぶ前に、品質（JPEG・WebP・HEIC/HEIF、0〜100）と圧縮（PNGは0〜9、TIFFは0＝圧縮なし・1〜9＝LZW。WICには段階指定がありません）を指定できます。
 

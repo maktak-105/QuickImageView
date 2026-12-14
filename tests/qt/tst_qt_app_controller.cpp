@@ -139,7 +139,7 @@ void QtAppControllerTest::defaultsAreJapanese() {
     QtAppController controller;
     QVERIFY(!controller.english());
     QCOMPARE(controller.appName(), QStringLiteral("QuickImageView"));
-    QCOMPARE(controller.appVersion(), QStringLiteral("4.2.0"));
+    QCOMPARE(controller.appVersion(), QStringLiteral("4.3.0"));
     QVERIFY(!controller.hasImage());
     QVERIFY(controller.statusText().contains(QStringLiteral("画像")));
 }
@@ -736,8 +736,8 @@ void QtAppControllerTest::contextMenuCoversEveryOpenableSuffix() {
         QVERIFY2(suffixes.contains(suffix), qPrintable(suffix));
     }
     for (const QString& suffix : {QStringLiteral("heic"), QStringLiteral("heif"), QStringLiteral("webp"),
-                                  QStringLiteral("jpg"), QStringLiteral("png"), QStringLiteral("ico"),
-                                  QStringLiteral("jxr"), QStringLiteral("dds")}) {
+                                  QStringLiteral("avif"), QStringLiteral("jpg"), QStringLiteral("png"),
+                                  QStringLiteral("ico"), QStringLiteral("jxr"), QStringLiteral("dds")}) {
         QVERIFY2(suffixes.contains(suffix), qPrintable(suffix));
     }
     QStringList unique = suffixes;

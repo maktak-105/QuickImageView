@@ -10,7 +10,7 @@ $target = [IO.Path]::GetFullPath($InstallDirectory)
 
 # Every image the application opens (kept in step with ContextMenuEntry::suffixes() in src/app/context_menu_entry.cpp;
 # a test compares the two lists). "image" is the old image-wide entry of versions 3.x to 4.1.
-$suffixes = @('jpg', 'jpeg', 'png', 'tif', 'tiff', 'bmp', 'gif', 'webp', 'heic', 'heif', 'ico', 'jxr', 'wdp', 'hdp', 'dds')
+$suffixes = @('jpg', 'jpeg', 'png', 'tif', 'tiff', 'bmp', 'gif', 'webp', 'heic', 'heif', 'avif', 'ico', 'jxr', 'wdp', 'hdp', 'dds')
 
 function Remove-EmptyKey([string]$Path) {
     if ((Test-Path -LiteralPath $Path) -and

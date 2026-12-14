@@ -2,7 +2,7 @@
 
 [English version spec.md](spec.md)
 
-QuickImageViewは、Qt 6（Qt Quick / QML）、C++17、Windows Imaging Component（WIC）、CMakeで構築するWindows向け画像ビューアー・編集アプリです。画像処理はGUIに依存しないC++へ分離しています。本書の対象バージョンは4.2.0です。
+QuickImageViewは、Qt 6（Qt Quick / QML）、C++17、Windows Imaging Component（WIC）、CMakeで構築するWindows向け画像ビューアー・編集アプリです。画像処理はGUIに依存しないC++へ分離しています。本書の対象バージョンは4.3.0です。
 
 ## 表示と操作
 
@@ -31,7 +31,7 @@ QuickImageViewは、Qt 6（Qt Quick / QML）、C++17、Windows Imaging Component
 
 ## Windows連携
 
-- ファイル > 設定から、Explorerの右クリックメニューへの登録・解除を行う（現在のユーザー、HKCU）。登録は、アプリが開く全ての画像（JPG、JPEG、PNG、TIF、TIFF、BMP、GIF、WebP、HEIC、HEIF、ICO、JXR、WDP、HDP、DDS）の拡張子ごとに行う。画像全体への1件の登録にしないのは、PCによっては、画像全体への登録がHEIC・HEIF・WebPのファイルにシェルで反映されないため。項目のアイコンは`QuickImageView.exe`に埋め込まれたものを使う（別のアイコンファイルは無い）。
+- ファイル > 設定から、Explorerの右クリックメニューへの登録・解除を行う（現在のユーザー、HKCU）。登録は、アプリが開く全ての画像（JPG、JPEG、PNG、TIF、TIFF、BMP、GIF、WebP、HEIC、HEIF、AVIF、ICO、JXR、WDP、HDP、DDS）の拡張子ごとに行う。画像全体への1件の登録にしないのは、PCによっては、画像全体への登録がHEIC・HEIF・WebP・AVIFのファイルにシェルで反映されないため。項目のアイコンは`QuickImageView.exe`に埋め込まれたものを使う（別のアイコンファイルは無い）。
 - 起動時に、この実行ファイルを起動する登録を修復する。足りない拡張子の登録を追加し、古いアイコンの指定を書き直し、以前の版の「画像全体」への登録を消す。別の実行ファイルの登録には触れず、一度も登録していない場合は何も作らない。
 - ファイル > 設定から、ウィンドウサイズ（内側の表示領域の幅と高さ、ピクセル。480×320〜7680×4320、既定は720×480）も指定する。値は`%LOCALAPPDATA%\maktak-105\QuickImageView\settings.ini`に保存し、次回の起動時に（プライマリ画面に収まる範囲で）使い、最大化中でなければ現在のウィンドウにも反映する。
 - `scripts/install.ps1`は`%LOCALAPPDATA%`配下へユーザー単位でインストールし、`-NoRegisterContextMenu`を指定しない限り右クリックメニューへ登録する。
@@ -46,8 +46,8 @@ QuickImageViewは、Qt 6（Qt Quick / QML）、C++17、Windows Imaging Component
 
 ## 対応画像形式
 
-- 開く: BMP、GIF、ICO、JPEG、JPEG XR、PNG、TIFF、Windows Media Photo、DDSはWICで読み込む。WebPはQtのWebP画像フォーマットプラグインで読み込む。HEICとHEIFは導入済みのWICコーデックで読み込む。
-- 「画像を開く」ダイアログにはJPG/JPEG、PNG、TIFF、BMP、GIF、WebP、HEIC、HEIFを表示する。
+- 開く: BMP、GIF、ICO、JPEG、JPEG XR、PNG、TIFF、Windows Media Photo、DDSはWICで読み込む。WebPはQtのWebP画像フォーマットプラグインで読み込む。HEIC、HEIF、AVIFは導入済みのWICコーデックで読み込む。
+- 「画像を開く」ダイアログにはJPG/JPEG、PNG、TIFF、BMP、GIF、WebP、HEIC、HEIF、AVIFを表示する。
 
 ## 対象外
 

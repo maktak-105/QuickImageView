@@ -1,4 +1,4 @@
-QuickImageView - Distribution package v4.2.0
+QuickImageView - Distribution package v4.3.0
 
 This document describes the package contents and the documented behavior of
 this version.
@@ -46,7 +46,7 @@ EXIF and saving:
 Supported formats and codecs:
 - Open: BMP, GIF, ICO, JPEG, JPEG XR, PNG, TIFF, Windows Media Photo, and DDS
   use Windows Imaging Component (WIC). WebP uses Qt's WebP image-format plugin.
-  HEIC and HEIF need a compatible WIC codec installed on the computer.
+  HEIC, HEIF, and AVIF need a compatible WIC codec installed on the computer.
 - Save as: PNG, JPEG, BMP, TIFF, WebP, and HEIC/HEIF. TIFF is written through
   WIC. HEIC/HEIF saving needs a Windows HEIF encoder (HEIF Image Extensions and
   HEVC Video Extensions) and fails without it.
@@ -63,7 +63,7 @@ Language, theme, and Windows integration:
 - The menu order is File, Edit, Help. Help > Help opens the bundled help and
   Help > About opens the version dialog.
 - File > Settings adds or removes QuickImageView in the Explorer right-click menu
-  of every image type it opens, including HEIC, HEIF, and WebP (current user, HKCU). It also sets the window size in pixels (default
+  of every image type it opens, including HEIC, HEIF, WebP, and AVIF (current user, HKCU). It also sets the window size in pixels (default
   720 x 480), which is used at the next start and applied to the current window.
 
 Distribution files

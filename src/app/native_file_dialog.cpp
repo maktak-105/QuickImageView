@@ -62,7 +62,7 @@ QList<FileType> saveFileTypes() {
 QStringList openImageSuffixes() {
     return {QStringLiteral("jpg"), QStringLiteral("jpeg"), QStringLiteral("png"), QStringLiteral("tif"),
             QStringLiteral("tiff"), QStringLiteral("bmp"), QStringLiteral("gif"), QStringLiteral("webp"),
-            QStringLiteral("heic"), QStringLiteral("heif")};
+            QStringLiteral("heic"), QStringLiteral("heif"), QStringLiteral("avif")};
 }
 
 QString pickOpenFile(const QString& title, const QString& typeLabel, const QStringList& suffixes) {

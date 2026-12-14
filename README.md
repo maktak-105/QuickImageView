@@ -2,7 +2,7 @@
 
 QuickImageView is a lightweight Windows image viewer and editor built with Qt 6 (Qt Quick / QML) and C++17. It opens, edits, and converts images, and switches between Japanese and English.
 
-Version: **v4.2.0**
+Version: **v4.3.0**
 
 ## Download
 
@@ -30,13 +30,13 @@ Version 4 replaces the earlier Win32 implementation. The 3.x releases (up to v3.
 - Show file name, dimensions, format, file size, and EXIF make, model, and capture date in a floating window that can be copied
 - Save as another format with quality or compression options; the file picker opens in the image's folder, the source image and existing files are never overwritten (a warning dialog says so), a missing extension is added from the selected file type, and the saved file is reloaded as the current image
 - Convert an image from the command line with `--convert`
-- Add QuickImageView to the Explorer right-click menu of every image type it opens (including HEIC, HEIF, and WebP), and set the window size (default 720 x 480), in File > Settings
+- Add QuickImageView to the Explorer right-click menu of every image type it opens (including HEIC, HEIF, WebP, and AVIF), and set the window size (default 720 x 480), in File > Settings
 - Switch between Japanese and English with the upper-right button
 - Dark theme (including the title bar), in-app Help, and an About dialog
 
 ## Supported formats
 
-- Open: BMP, GIF, ICO, JPEG, JPEG XR, PNG, TIFF, Windows Media Photo, and DDS through Windows Imaging Component (WIC); WebP through Qt's WebP image-format plugin; HEIC and HEIF when a compatible WIC codec is installed.
+- Open: BMP, GIF, ICO, JPEG, JPEG XR, PNG, TIFF, Windows Media Photo, and DDS through Windows Imaging Component (WIC); WebP through Qt's WebP image-format plugin; HEIC, HEIF, and AVIF when a compatible WIC codec is installed.
 - Save as: PNG, JPEG, BMP, TIFF, WebP, and HEIC/HEIF. TIFF is written through WIC, so no Qt plugin is needed. HEIC/HEIF saving requires a Windows HEIF encoder (HEIF Image Extensions and HEVC Video Extensions) and fails without it.
 - Quality (JPEG, WebP, and HEIC/HEIF, 0-100) and compression (PNG 0-9; TIFF 0 = uncompressed, 1-9 = LZW, WIC has no level) can be set before choosing the destination.
 

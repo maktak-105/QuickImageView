@@ -1,4 +1,7 @@
 QuickImageView Changelog
+v4.3.0 (2026-12-14)
+- The Explorer right-click entry "Open with QuickImageView" now includes AVIF. AVIF could already be opened through WIC when a codec is installed, but the entry did not appear because .avif was not registered. The Open dialog lists AVIF as well. An existing entry gains .avif at the next start.
+
 v4.2.0 (2026-09-21)
 - Fixed HEIC/HEIF saving, which always failed in v4.1.0.
 - A failed save no longer leaves an empty file behind, and an existing file is never touched.

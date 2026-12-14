@@ -18,7 +18,7 @@ $target = [IO.Path]::GetFullPath($InstallDirectory)
 # Every image the application opens (kept in step with ContextMenuEntry::suffixes() in src/app/context_menu_entry.cpp;
 # a test compares the two lists). The entry is registered per extension: on some PCs the shell does not apply an
 # image-wide key to .heic, .heif and .webp files.
-$suffixes = @('jpg', 'jpeg', 'png', 'tif', 'tiff', 'bmp', 'gif', 'webp', 'heic', 'heif', 'ico', 'jxr', 'wdp', 'hdp', 'dds')
+$suffixes = @('jpg', 'jpeg', 'png', 'tif', 'tiff', 'bmp', 'gif', 'webp', 'heic', 'heif', 'avif', 'ico', 'jxr', 'wdp', 'hdp', 'dds')
 
 if (-not (Test-Path -LiteralPath $source -PathType Leaf)) {
     throw "Built executable not found: $source"
